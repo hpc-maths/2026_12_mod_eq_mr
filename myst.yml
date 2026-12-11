@@ -1,0 +1,28 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  title: Modified equation and error analyses of Finite Volume schemes on adaptive meshes tackling convection PDEs
+  description: Companion book of the paper "Error analyses of Finite Volume schemes on adaptive meshes for convection PDEs through the combination of multiresolution analysis and modified equation theory" (2026)
+  github: https://github.com/hpc-maths/2026_12_mod_eq_mr
+  keywords:
+    - adaptive multiresolution
+    - modified equation
+    - finite volume
+    - samurai
+  math:
+    '\ellmax': '\bar{\ell}'
+    '\ellmin': '\underline{\ell}'
+  exclude:
+    - README.md
+    - code/build/**
+  toc:
+    - file: contents/index.md
+    - title: Error analysis with symbolic computing
+      children:
+        - file: contents/symbolic/ErrorAnalysis_OSMP_MRA.ipynb
+site:
+  template: book-theme
+  options:
+    hide_toc: false
+    favicon: favicon.png
+    logo: logo.png
